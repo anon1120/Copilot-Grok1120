@@ -1,0 +1,15 @@
+github: [free2bfree, curtis-martin]   # up to 4 usernames
+patreon: free2bfree                   # single username
+open_collective: free2bfree           # single slug
+ko_fi: free2bfree                     # single username
+tidelift: npm/free2bfree              # platform/package
+community_bridge: cloud-foundry       # project name
+liberapay: free2bfree                 # single username
+issuehunt: free2bfree                 # single username
+lfx_crowdfunding: cloud-foundry       # project name
+polar: free2bfree                     # single username
+buy_me_a_coffee: free2bfree           # single username
+thanks_dev: free2bfree                # single username
+custom: ['https://free2bfree.com/support']   # up to 4 URLs
+# These are supported funding model platforms
+
